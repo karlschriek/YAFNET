@@ -31,6 +31,7 @@ using ServiceStack.Model;
 /// <summary>
 /// The asp net users.
 /// </summary>
+[Alias("Users")]
 [Serializable]
 public class AspNetUsers : AspNetUsers<string>
 {

@@ -29,6 +29,7 @@ namespace YAF.Types.Models.Identity;
 /// <summary>
 /// The asp net user logins.
 /// </summary>
+[Alias("UserLogins")]
 public class AspNetUserLogins : AspNetUserLogins<string>;
 
 /// <summary>

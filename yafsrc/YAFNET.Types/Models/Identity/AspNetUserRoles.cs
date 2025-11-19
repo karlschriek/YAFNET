@@ -29,6 +29,7 @@ namespace YAF.Types.Models.Identity;
 /// <summary>
 /// The asp net user roles.
 /// </summary>
+[Alias("UserRoles")]
 public class AspNetUserRoles : AspNetUserRoles<string, string>;
 
 /// <summary>

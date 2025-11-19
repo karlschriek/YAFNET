@@ -29,6 +29,7 @@ namespace YAF.Types.Models.Identity;
 /// <summary>
 /// The asp net user claims.
 /// </summary>
+[Alias("UserClaims")]
 public class AspNetUserClaims : AspNetUserClaims<string>;
 
 /// <summary>

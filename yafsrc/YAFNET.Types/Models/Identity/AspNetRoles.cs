@@ -31,6 +31,7 @@ using ServiceStack.Model;
 /// <summary>
 /// The asp net roles.
 /// </summary>
+[Alias("Roles")]
 public class AspNetRoles : AspNetRoles<string>
 {
     /// <summary>

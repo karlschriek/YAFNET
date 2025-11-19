@@ -87,7 +87,7 @@ public class YafNamingStrategyBaseOverride : INamingStrategy
     /// <returns>Returns the name of the table.</returns>
     public string GetTableName(string name)
     {
-        return name is "UserRoles" or "Roles"
+        return name is "Users" or "Roles" or "UserClaims" or "UserLogins" or "UserRoles"
                    ? name
                    : $"{Config.DatabaseObjectQualifier}{name}";
     }
@@ -99,7 +99,7 @@ public class YafNamingStrategyBaseOverride : INamingStrategy
     /// <returns>System.String.</returns>
     public string GetTableAlias(string name)
     {
-        return name is "UserRoles" or "Roles"
+        return name is "Users" or "Roles" or "UserClaims" or "UserLogins" or "UserRoles"
             ? name
             : $"{Config.DatabaseObjectQualifier}{name}";
     }
